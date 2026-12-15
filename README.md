@@ -1,6 +1,6 @@
 # Event Registration Management System (Backend API)
 
-A **backend-only** RESTful service for **FSD-07 — Event Registration Management System**, built with **Java 21**, **Spring Boot 3.5.7**, **Spring Security + JWT**, **Spring Data MongoDB**, and **MongoDB Atlas**.
+A **backend-only** RESTful service for **Event Registration Management System**, built with **Java 21**, **Spring Boot 3.5.7**, **Spring Security + JWT**, **Spring Data MongoDB**, and **MongoDB Atlas**.
 
 > **Scope Note:** This repository contains **only the backend API service and tests**. No frontend application or Docker files are included.
 
@@ -36,7 +36,7 @@ The Event Registration Management System enables **ORGANIZER** users to create a
 
 ---
 
-## Assignment Objectives (FSD-07)
+## Assignment Objectives 
 
 - Implement JWT-based user registration and authentication with BCrypt password hashing.
 - Enforce role-based access control (`USER`, `ORGANIZER`) and resource ownership at the backend.
