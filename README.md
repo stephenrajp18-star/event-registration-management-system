@@ -94,7 +94,7 @@ HTTP Client / Postman / Swagger UI
 ## Package Structure
 
 ```text
-src/main/java/com/eventregistration/
+backend/src/main/java/com/eventregistration/
 ├── EventRegistrationApplication.java
 ├── config/
 │   ├── MongoConfig.java                # @EnableMongoAuditing & MongoTransactionManager
@@ -321,8 +321,9 @@ Configure these environment variables before starting the application (see [.env
 
 ## Maven Commands & Running Locally
 
-1. **Create and export your environment file (never commit `.env`):**
+1. **Navigate to the backend folder, create and export your environment file (never commit `.env`):**
    ```bash
+   cd backend
    cp .env.example .env
    # Edit .env with your MongoDB Atlas URI, JWT_SECRET, and ORGANIZER_INVITE_CODE
    set -a; source .env; set +a
@@ -347,10 +348,12 @@ Configure these environment variables before starting the application (see [.env
 
 - **Run unit tests only (no database network access required):**
   ```bash
+  cd backend
   mvn test -Dtest="com/eventregistration/unit/*Test,EventRegistrationApplicationTests"
   ```
 - **Run the complete test suite (unit + live MongoDB Atlas + end-to-end MockMvc + concurrency stress tests):**
   ```bash
+  cd backend
   set -a; source .env; set +a
   mvn clean test
   ```
