@@ -409,8 +409,9 @@ Configure these environment variables before starting the application (see [.env
 
 ---
 
-### Live Backend URL
-- **Render API:** https://event-registration-management-system-314t.onrender.com
+### Live Deployment Links
+- **Live Frontend (Vercel):** https://event-registration-management-syste-mu.vercel.app
+- **Live Backend (Render):** https://event-registration-management-system-314t.onrender.com
 - **Swagger UI:** https://event-registration-management-system-314t.onrender.com/swagger-ui.html
 
 ---
