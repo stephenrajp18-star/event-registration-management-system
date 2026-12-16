@@ -1,6 +1,6 @@
 # Event Registration Management System (Backend API)
 
-A **backend-only** RESTful service for **FSD-07 — Event Registration Management System**, built with **Java 21**, **Spring Boot 3.5.7**, **Spring Security + JWT**, **Spring Data MongoDB**, and **MongoDB Atlas**.
+A **backend-only** RESTful service for **Event Registration Management System**, built with **Java 21**, **Spring Boot 3.5.7**, **Spring Security + JWT**, **Spring Data MongoDB**, and **MongoDB Atlas**.
 
 > **Scope Note:** This repository contains **only the backend API service and tests**. No frontend application or Docker files are included.
 
@@ -36,7 +36,7 @@ The Event Registration Management System enables **ORGANIZER** users to create a
 
 ---
 
-## Assignment Objectives (FSD-07)
+## Assignment Objectives 
 
 - Implement JWT-based user registration and authentication with BCrypt password hashing.
 - Enforce role-based access control (`USER`, `ORGANIZER`) and resource ownership at the backend.
@@ -94,7 +94,7 @@ HTTP Client / Postman / Swagger UI
 ## Package Structure
 
 ```text
-src/main/java/com/eventregistration/
+backend/src/main/java/com/eventregistration/
 ├── EventRegistrationApplication.java
 ├── config/
 │   ├── MongoConfig.java                # @EnableMongoAuditing & MongoTransactionManager
@@ -321,8 +321,9 @@ Configure these environment variables before starting the application (see [.env
 
 ## Maven Commands & Running Locally
 
-1. **Create and export your environment file (never commit `.env`):**
+1. **Navigate to the backend folder, create and export your environment file (never commit `.env`):**
    ```bash
+   cd backend
    cp .env.example .env
    # Edit .env with your MongoDB Atlas URI, JWT_SECRET, and ORGANIZER_INVITE_CODE
    set -a; source .env; set +a
@@ -347,10 +348,12 @@ Configure these environment variables before starting the application (see [.env
 
 - **Run unit tests only (no database network access required):**
   ```bash
+  cd backend
   mvn test -Dtest="com/eventregistration/unit/*Test,EventRegistrationApplicationTests"
   ```
 - **Run the complete test suite (unit + live MongoDB Atlas + end-to-end MockMvc + concurrency stress tests):**
   ```bash
+  cd backend
   set -a; source .env; set +a
   mvn clean test
   ```
