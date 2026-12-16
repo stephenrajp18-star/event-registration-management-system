@@ -2,7 +2,7 @@
 
 A **backend-only** RESTful service for **Event Registration Management System**, built with **Java 21**, **Spring Boot 3.5.7**, **Spring Security + JWT**, **Spring Data MongoDB**, and **MongoDB Atlas**.
 
-> **Scope Note:** This repository contains **only the backend API service and tests**. No frontend application or Docker files are included.
+> **Repository Layout:** `backend/` contains the Spring Boot + MongoDB Atlas REST API, and `frontend/` contains the React + Vite web application connected to `https://event-registration-management-system-314t.onrender.com`.
 
 **GitHub Repository:** https://github.com/stephenrajp18-star/event-registration-management-system
 
@@ -406,6 +406,25 @@ Configure these environment variables before starting the application (see [.env
 6. **Check Registration Status & Organizer Overview:**
    - User: `GET http://localhost:8080/api/registrations/my` (`Bearer {{userToken}}`).
    - Organizer: `GET http://localhost:8080/api/organizer/dashboard` and `GET http://localhost:8080/api/registrations/event/{{eventId}}` (`Bearer {{organizerToken}}`).
+
+---
+
+### Live Backend URL
+- **Render API:** https://event-registration-management-system-314t.onrender.com
+- **Swagger UI:** https://event-registration-management-system-314t.onrender.com/swagger-ui.html
+
+---
+
+## Frontend Setup (React + Vite)
+
+```bash
+cd frontend
+cp .env.example .env
+npm install
+npm run dev
+```
+
+The frontend runs on `http://localhost:5173` and connects to `VITE_API_BASE_URL` (configured to `https://event-registration-management-system-314t.onrender.com` by default).
 
 ---
 
