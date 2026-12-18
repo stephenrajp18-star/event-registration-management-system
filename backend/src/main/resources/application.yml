@@ -17,7 +17,7 @@ app:
   organizer:
     invite-code: ${ORGANIZER_INVITE_CODE:}
   cors:
-    allowed-origins: ${CORS_ALLOWED_ORIGINS:http://localhost:5173,http://127.0.0.1:5173,http://localhost:3000,https://event-registration-management-syste-mu.vercel.app}
+    allowed-origins: ${CORS_ALLOWED_ORIGINS:http://localhost:*,http://127.0.0.1:*,https://*.vercel.app}
 
 springdoc:
   api-docs:
